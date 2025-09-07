@@ -28,10 +28,12 @@ export default function Contact() {
         </p>
         
         <a 
-          href="/resume.pdf" 
-          className="bg-cyan-400 text-slate-900 px-8 py-4 rounded-lg hover:bg-cyan-300 transition-all duration-300 text-lg font-semibold inline-block mb-16"
+        href="https://drive.google.com/file/d/1YqsWd87L8HuHmUOmqwhq_M-ZIscJfy_2/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="bg-cyan-400 text-slate-900 px-8 py-4 rounded-lg hover:bg-cyan-300 transition-all duration-300 text-lg font-semibold inline-block mb-16"
         >
-          Download Resume
+        Download Resume
         </a>
         
         {/* Social Links */}

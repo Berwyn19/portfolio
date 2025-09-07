@@ -58,9 +58,9 @@ export default function Hero() {
             View My Work
             <span className="ml-2 group-hover:translate-x-1 transition-transform duration-300 inline-block">→</span>
           </Link>
-          <button className="bg-cyan-400 text-slate-900 px-8 py-4 rounded-lg hover:bg-cyan-300 transition-all duration-300 text-lg font-semibold">
+          <Link to='/contact' className="bg-cyan-400 text-slate-900 px-8 py-4 rounded-lg hover:bg-cyan-300 transition-all duration-300 text-lg font-semibold">
             Get In Touch
-          </button>
+          </Link>
         </div>
         
         {/* Scroll indicator */}

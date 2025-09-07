@@ -4,6 +4,13 @@ import { Link } from 'react-router-dom';
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  const handleResumeClick = () => {
+    window.open(
+      "https://drive.google.com/file/d/1YqsWd87L8HuHmUOmqwhq_M-ZIscJfy_2/view?usp=sharing",
+      "_blank"
+    );
+  };
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-cyan-500/20">
       <nav className="max-w-7xl mx-auto px-6 py-4">
@@ -31,7 +38,10 @@ export default function Header() {
             <Link to="/contact" className="text-cyan-300 hover:text-cyan-400">
               <span className="text-cyan-500 text-sm">04.</span> Contact
             </Link>
-            <button className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded hover:bg-cyan-400/10 transition-all duration-300">
+            <button 
+              onClick={handleResumeClick}
+              className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded hover:bg-cyan-400/10 transition-all duration-300"
+            >
               Resume
             </button>
           </div>
@@ -66,7 +76,10 @@ export default function Header() {
             <Link to="/experience" onClick={() => setMobileOpen(false)}>02. Experience</Link>
             <Link to="/project" onClick={() => setMobileOpen(false)}>03. Project</Link>
             <Link to="/contact" onClick={() => setMobileOpen(false)}>04. Contact</Link>
-            <button className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded hover:bg-cyan-400/10">
+            <button
+              onClick={handleResumeClick}
+              className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded hover:bg-cyan-400/10 transition-all duration-300"
+            >
               Resume
             </button>
           </div>
